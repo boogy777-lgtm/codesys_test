@@ -1,5 +1,2 @@
-<!-- R7-XMLST-AGENT-RULES -->
-## XML/ST: обязательное правило / mandatory rule
-Запрещено удалять, менять, переводить или перемещать служебные строки `R7-ST/1 declaration` и `R7-ST/1 implementation` в парных файлах `.st`. Сохраняйте их LF и отдельный LF перед границей реализации. Правьте только код и обычные комментарии; `END_VAR` не является границей.
+Запрещено удалять, менять, переводить или перемещать служебные строки `R7-ST/1 declaration` и `R7-ST/1 implementation`Сохраняйте их LF и отдельный LF перед границей реализации. Правьте только код и обычные комментарии; `END_VAR` не является границей.
 Never delete, edit, translate or move the `R7-ST/1 declaration` and `R7-ST/1 implementation` markers in paired `.st` files. Preserve their LF endings and the separate LF before the implementation marker. Edit only the source text and ordinary comments; `END_VAR` is not the boundary.
-<!-- /R7-XMLST-AGENT-RULES -->
