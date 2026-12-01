@@ -4621,6 +4621,69 @@
               </map>
             </native-state>
             <st part="paired" path="Untitled4/CODESYS_Control_Win_V3_x64/Plc Logic/Application/POU/POU.st" />
+            <object guid="390e13c0-f058-448b-a6fa-1df80525bf5c" name="ACT" kind="implementation" typeGuid="8ac092e5-3128-4e26-9e7e-11016c6684f2">
+              <native-state>
+                <map>
+                  <map name="payload">
+                    <map name="meta">
+                      <map name="Graph">
+                        <string name="@Type" value="81297157" />
+                        <map name="@Value">
+                          <string name="Guid" value="(Guid)390e13c0-f058-448b-a6fa-1df80525bf5c" />
+                          <string name="ParentGuid" value="(Guid)fa2e3eb3-a341-4565-8ac6-331f2af03f7d" />
+                          <string name="Name" value="(string)ACT" />
+                          <map name="Properties">
+                            <string name="@Type" value="2c41fa04:IDictionary" />
+                            <map name="@Value" />
+                          </map>
+                          <string name="TypeGuid" value="(Guid)8ac092e5-3128-4e26-9e7e-11016c6684f2" />
+                          <map name="EmbeddedTypeGuids">
+                            <string name="@Type" value="[Guid]" />
+                            <list name="@Value">
+                              <string value="(Guid)3b83b776-fb25-43b8-99f2-3c507c9143fc" />
+                            </list>
+                          </map>
+                        </map>
+                      </map>
+                      <map name="TypeInfos">
+                        <string name="2c41fa04" value="{2c41fa04-1834-41c1-816e-303c7aa2c05b}" />
+                        <string name="81297157" value="{81297157-7ec9-45ce-845e-84cab2b88ade}" />
+                        <string name="Guid" value="System.Guid" />
+                        <string name="string" value="System.String" />
+                      </map>
+                    </map>
+                    <map name="object">
+                      <map name="Graph">
+                        <string name="@Type" value="8ac092e5" />
+                        <map name="@Value">
+                          <map name="Implementation">
+                            <string name="@Type" value="3b83b776" />
+                            <map name="@Value">
+                              <map name="TextDocument">
+                                <string name="@Type" value="f3878285" />
+                                <map name="@Value">
+                                  <null name="TextBlobForSerialisation" />
+                                  <string name="LineInfoPersistence" value="(string)390e13c0-f058-448b-a6fa-1df80525bf5c_Impl_LineIds" />
+                                </map>
+                              </map>
+                            </map>
+                          </map>
+                          <string name="UniqueIdGenerator" value="(string)1" />
+                        </map>
+                      </map>
+                      <map name="TypeInfos">
+                        <string name="3b83b776" value="{3b83b776-fb25-43b8-99f2-3c507c9143fc}" />
+                        <string name="8ac092e5" value="{8ac092e5-3128-4e26-9e7e-11016c6684f2}" />
+                        <string name="f3878285" value="{f3878285-8e4f-490b-bb1b-9acbb7eb04db}" />
+                        <string name="string" value="System.String" />
+                      </map>
+                    </map>
+                  </map>
+                  <string name="FormatVersion" value="1.0" />
+                </map>
+              </native-state>
+              <st part="implementation" path="Untitled4/CODESYS_Control_Win_V3_x64/Plc Logic/Application/POU/ACT/ACT.implementation.st" />
+            </object>
           </object>
         </object>
       </object>
