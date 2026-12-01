@@ -1,0 +1,4 @@
+*.st -text
+*.r7bin -text
+/project.xml -text
+/.r7-project-format -text
